@@ -1,0 +1,23 @@
+# Ignore documentation requested by user
+README.md
+
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Build artifacts
+dist/
+build/
+
+# Logs and other debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
