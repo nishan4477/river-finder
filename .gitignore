@@ -1,12 +1,8 @@
-# Ignore documentation requested by user
-README.md
-
 # Node dependencies
 node_modules/
 
 # Environment files
 .env
-.env.*
 
 # Build artifacts
 dist/
@@ -21,3 +17,6 @@ pnpm-debug.log*
 # OS generated files
 .DS_Store
 Thumbs.db
+
+#file are store 
+data/

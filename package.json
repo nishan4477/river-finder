@@ -3,8 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "extract:river": "bash scripts/extract-river.sh",
+    "import:river": "node scripts/import-rivers.js",
+    "db:ensure-rivers": "node scripts/create-rivers-collection.js"
   },
   "keywords": [],
   "author": "",
@@ -14,6 +19,7 @@
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
+    "joi": "^18.0.2",
     "mongoose": "^9.0.0"
   }
 }

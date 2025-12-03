@@ -1,13 +1,12 @@
+import dotenv from "dotenv";
 import mongoose from "mongoose";
 
-const uri = process.env.MONGODB_URI;
+dotenv.config();
+
+const uri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/test";
 
 export const connectDB = async () => {
   try {
-    if (!uri) {
-      throw new Error("MONGODB_URI is not defined");
-    }
-
     mongoose.set("strictQuery", false);
     const connection = await mongoose.connect(uri, {
       serverSelectionTimeoutMS: 5000,
